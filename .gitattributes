@@ -1,0 +1,3 @@
+# Keep every checkout byte-exact: the dossier embeds the dashboard's source, so a
+# CRLF conversion on checkout would change the bytes the build reads.
+* -text
