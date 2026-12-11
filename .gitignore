@@ -1,0 +1,10 @@
+# build output (the scorer runs main.ts into /output of its own)
+out/
+
+# local kit download and scratch work
+kit.tar.gz
+token-radar-01-kit/
+.scratch/
+.freebuff/
+node_modules/
+*.log
